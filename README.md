@@ -40,7 +40,7 @@ No VS Code: instale o **Extension Pack for Java** 🧩, abra o arquivo `.java` e
 - [x] ☕ Fundamentos e exemplos de iniciante (`src/iniciante/condicionais`)
 - [ ] 🧱 Intermediário (POO, coleções, generics)
 - [ ] 🚀 Avançado (Big-O, Streams)
-- [ ] 🛠️ Projetos (Cadastro de Ninjas, MovieFlix)
-- [ ] 🎯 Complementares (SQL, Docker, LeetCode e mentorias)
+- [ ] 🎮 Desafios (cada exercício novo é uma fase e cada bug é um "efeito especial" 🐛)
+- [ ] 🎯 Complementares (SQL e Docker) 🧰
 
-Marque os itens conforme avançar e adicione os novos exercícios em `src/`. 💪
+Marque os itens conforme avançar, coloque os exercícios novos em `src/` e comemore cada ✅. Meta: virar um mural de checkmarks! 🐛➡️✨

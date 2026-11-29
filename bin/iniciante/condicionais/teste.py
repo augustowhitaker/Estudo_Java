@@ -1,1 +1,0 @@
-print("isso em um teste em pyton")
